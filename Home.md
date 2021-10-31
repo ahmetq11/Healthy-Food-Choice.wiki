@@ -1,1 +1,2 @@
-Welcome to the Healty-Food-Choice wiki!
+This wiki was created to document all the steps during the development of the Healthy Food Choice project from idea to implementation.
+All steps in the planning and development process of the project will be documented under the relevant pages and will be updated at regular intervals.
