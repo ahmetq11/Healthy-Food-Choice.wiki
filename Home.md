@@ -1,2 +1,3 @@
 This wiki was created to document all the steps during the development of the Healthy Food Choice project from idea to implementation.
 All steps in the planning and development process of the project will be documented under the relevant pages and will be updated at regular intervals.
+Print out reports will be on this [Google Doc](https://docs.google.com/document/d/1lry1rTP8OSfJ3fvCblm0_7M2dWW-9SbZg1N_VNRps5o/edit?usp=sharing) _(Of course, only those with authority can access it. 💖 )_
